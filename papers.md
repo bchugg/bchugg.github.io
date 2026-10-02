@@ -24,7 +24,7 @@ image: /assets/images/manuscript.jpeg
 
 <h1></h1>
 
-Some selected papers. For a full list see my <a href="{% link assets/files/cv.pdf %}">CV</a>.
+Selected papers. For a full list see my <a href="{% link assets/files/cv.pdf %}">CV</a>.
 
 <h2> Preprints </h2>
 
