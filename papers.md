@@ -19,8 +19,6 @@ image: /assets/images/manuscript.jpeg
   | reverse 
   | uniq %}
 
-  
-<!-- <h1> Selected papers </h1> -->
 
 <h1></h1>
 
@@ -54,7 +52,7 @@ Selected papers. For a full list see my <a href="{% link assets/files/cv.pdf %}"
   </table> 
 
 
-<h2> Publications </h2>
+<h2> Publications </h2> 
 
   <table class='papers-table'>
   {% for pub in pubs %}
