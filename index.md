@@ -8,7 +8,7 @@ image: /assets/images/heads.jpeg
 <img id='headerim' src="/assets/images/ben_pod_gray.png">
 
 
-I'm a PhD student in [machine learning](https://www.ml.cmu.edu/) and [statistics](https://www.cmu.edu/dietrich/statistics-datascience/index.html) at CMU, where I'm advised by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/). 
+I'm a PhD student in machine learning and statistics at CMU, where I'm advised by [Aaditya Ramdas](https://web.stanford.edu/~aramdas/). 
 
 
 Recently I've been thinking about anytime-valid and post-hoc inference, e-values, concentration, and the philosophy of statistics. Some papers are [here]({% link papers.md %}). 
