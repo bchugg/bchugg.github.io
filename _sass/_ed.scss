@@ -204,7 +204,8 @@ img {
     margin-left: 15px;
     margin-right: 25px;
     margin-bottom: 10px;
-    @media (max-width: 600px) {
+    // Stack once .container drops to its narrower width (see the 56em breakpoint above)
+    @media (max-width: 55.99em) {
       width: 200px;
       max-width: 70%;
       display: block;
@@ -212,6 +213,11 @@ img {
       margin-left: auto;
       margin-right: auto;
     }
+}
+
+/* Homepage text: stays in a column beside the floated header image */
+.home-text {
+  display: flow-root;
 }
 
 /* Tables */
