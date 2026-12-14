@@ -14,6 +14,6 @@ I'm a PhD student in machine learning and statistics at CMU, where I'm advised b
 
 Recently I've been thinking about statistical contract theory, e-values, time-uniform concentration and inference, and the philosophy of statistics. Some papers are [here]({% link papers.md %}). 
 
-I co-host [increments](https://incrementspodcast.com/) and [do you even lit?](https://doyouevenlit.com/) You can reach me at benchugg $$\alpha\tau$$ cmu.edu. Here is a [CV](assets/files/cv.pdf).
+I co-host [increments](https://incrementspodcast.com/) and blog at [steps to Phaeacia](https://www.stepstophaeacia.com/). You can reach me at benchugg $$\alpha\tau$$ cmu.edu. Here is a [CV](assets/files/cv.pdf).
 
 </div>

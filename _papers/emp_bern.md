@@ -8,5 +8,5 @@ date: "2025-12-26"
 link: "https://arxiv.org/pdf/2512.21300"
 code: "https://github.com/bchugg/empirical-bernstein"
 category: Theory
-show: False
+show: True
 ---
